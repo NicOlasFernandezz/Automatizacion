@@ -10,7 +10,7 @@ Feature: Realizar transferencia entre cuentas
   Scenario: Realizar transferencia sin seleccionar la cuenta
     When hacer click en el link Transfer Funds "//*[@id='MenuHyperLink3']"
     And hacer click en el botón Transfer Money "//*[@id='transfer']"
-    Then presenta el mensaje de alerta "From Account and To Account fields cannot be the same"
+    Then presenta el mensaje de alerta "From Account and To Account fields cannot be the same."
 
   Scenario Outline: Realizar transferencia con distintos montos
     When hacer click en el link Transfer Funds "//*[@id='MenuHyperLink3']"
